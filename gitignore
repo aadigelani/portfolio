@@ -1,0 +1,16 @@
+# Dependencies: never commit. Vercel runs `npm install` itself.
+# A committed Windows node_modules ships non-executable .bin shims
+# and win32-only native binaries, which breaks the Linux build.
+node_modules
+
+# Build output and incremental TypeScript state
+dist
+*.tsbuildinfo
+
+# Local / tooling
+.vercel
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
